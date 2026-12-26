@@ -61,7 +61,7 @@ The system aims to reduce manual paperwork, improve transparency, and make docum
 
 The application follows a structured document request and approval process.
 
-```mermaid
+mermaid
 flowchart TD
     A[Student Login] --> B[Submit Document Request]
     B --> C[Staff Advisor Review]
@@ -73,7 +73,7 @@ flowchart TD
     F -->|Approved| G
     G --> H[Document Ready for Collection]
     H --> I[Student Notification]
-```
+
 
 ### Workflow Diagram
 
