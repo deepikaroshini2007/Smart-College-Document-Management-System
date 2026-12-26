@@ -8,14 +8,14 @@
   <img src="https://img.shields.io/badge/Java-Swing-orange?style=for-the-badge&logo=java" alt="Java">
   <img src="https://img.shields.io/badge/Database-Oracle-red?style=for-the-badge&logo=oracle" alt="Oracle">
   <img src="https://img.shields.io/badge/IDE-Eclipse-purple?style=for-the-badge&logo=eclipseide" alt="Eclipse">
-  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" alt="Project Status">
+  <img src="https://img.shields.io/badge/Project-College%20Mini%20Project-blue?style=for-the-badge" alt="College Mini Project">
 </p>
 
 ---
 
 ## Overview
 
-The **Smart College Document Management System** is a desktop-based application developed to simplify and manage the process of requesting official college documents.
+The **Smart College Document Management System** is a desktop-based application developed as a college mini project to simplify and manage the process of requesting official college documents.
 
 Students can submit document requests and track their status through the application. Staff Advisors and HODs can review and approve requests, while the Admin manages document processing and collection.
 
@@ -61,30 +61,35 @@ flowchart TD
 
 A preview of the five main interfaces of the application.
 
-<table>
-  <tr>
-    <td align="center"><strong>Login Page</strong></td>
-    <td align="center"><strong>Student Dashboard</strong></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/screenshots/login_page.png" width="100%" alt="Login Page"></td>
-    <td align="center"><img src="docs/screenshots/myrequests_dashboard.png" width="100%" alt="Student Dashboard"></td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Staff Advisor Dashboard</strong></td>
-    <td align="center"><strong>HOD Dashboard</strong></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/screenshots/[STAFF_ADVISOR_FILENAME]" width="100%" alt="Staff Advisor Dashboard"></td>
-    <td align="center"><img src="docs/screenshots/hod_dashboard.png" width="100%" alt="HOD Dashboard"></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><strong>Admin Dashboard</strong></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><img src="docs/screenshots/admin_dashboard.png" width="75%" alt="Admin Dashboard"></td>
-  </tr>
-</table>
+### Login Page
+
+<p align="center">
+  <img src="docs/screenshots/login_page.png" width="85%" alt="Login Page">
+</p>
+
+### Student Dashboard
+
+<p align="center">
+  <img src="docs/screenshots/myrequests_dashboard.png" width="85%" alt="Student Dashboard">
+</p>
+
+### Staff Advisor Dashboard
+
+<p align="center">
+  <img src="docs/screenshots/staffadvisor_dashboard.png" width="85%" alt="Staff Advisor Dashboard">
+</p>
+
+### HOD Dashboard
+
+<p align="center">
+  <img src="docs/screenshots/hod_dashboard.png" width="85%" alt="HOD Dashboard">
+</p>
+
+### Admin Dashboard
+
+<p align="center">
+  <img src="docs/screenshots/admin_dashboard.png" width="85%" alt="Admin Dashboard">
+</p>
 
 <p align="center">
   <em>Explore the complete application gallery below.</em>
@@ -111,7 +116,13 @@ A preview of the five main interfaces of the application.
 
 ### Staff Advisor Module
 
-Add the Staff Advisor dashboard screenshot here once its filename is confirmed.
+| Staff Advisor Dashboard | Staff Advisor Profile |
+|---|---|
+| <img src="docs/screenshots/staffadvisor_dashboard.png" width="100%" alt="Staff Advisor Dashboard"> | <img src="docs/screenshots/staffadvisor_profile.png" width="100%" alt="Staff Advisor Profile"> |
+
+| Staff Notifications |
+|---|
+| <img src="docs/screenshots/staffnotification_dashboard.png" width="75%" alt="Staff Notifications"> |
 
 ### HOD Module
 
@@ -249,11 +260,19 @@ Update the username, password, and connection details according to your environm
 
 ---
 
-## Author
+## Project Information
 
-**S. Deepika**
+**Project Title:** Smart College Document Management System
 
-Computer Science and Engineering
+**Project Type:** College Mini Project
+
+**Developed By:** S. Deepika
+
+**Department:** Computer Science and Engineering
+
+**College:** Mepco Schlenk Engineering College (Autonomous)
+
+**Location:** Sivakasi, Tamil Nadu, India
 
 ---
 
